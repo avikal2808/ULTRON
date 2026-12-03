@@ -114,4 +114,4 @@ python ultron_assistant_v2.py
 
 ---
 
-This project is a demonstration of **System Intelligence by Vipanshu Mittal**. 
+This project is a demonstration of **System Intelligence by Avikal Pandey and Vipanshu Mittal**. 
