@@ -2,7 +2,7 @@
 
 ![ULTRON Logo](ult.png)
 
-**System Intelligence by Vipanshu Mittal**
+**System Intelligence by Avikal Pandey and Vipanshu Mittal**
 
 ---
 
