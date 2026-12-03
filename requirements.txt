@@ -1,0 +1,16 @@
+pvporcupine
+pyaudio
+speechrecognition
+requests
+pyttsx3
+customtkinter
+Pillow
+vlc
+pygame
+playsound
+spotipy
+psutil 
+googletrans==4.0.0rc1 
+pycaw 
+screen-brightness-control 
+opencv-python 

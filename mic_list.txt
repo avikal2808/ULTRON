@@ -1,0 +1,36 @@
+MIC_INDEX_0: Microsoft Sound Mapper - Input
+MIC_INDEX_1: Microphone Array (2- Realtek(R)
+MIC_INDEX_2: Microsoft Sound Mapper - Output
+MIC_INDEX_3: Speakers (2- Realtek(R) Audio)
+MIC_INDEX_4: Primary Sound Capture Driver
+MIC_INDEX_5: Microphone Array (2- Realtek(R) Audio)
+MIC_INDEX_6: Primary Sound Driver
+MIC_INDEX_7: Speakers (2- Realtek(R) Audio)
+MIC_INDEX_8: Speakers (2- Realtek(R) Audio)
+MIC_INDEX_9: Microphone Array (2- Realtek(R) Audio)
+MIC_INDEX_10: Microphone (Realtek HD Audio Mic input)
+MIC_INDEX_11: Speakers 1 (Realtek HD Audio output with SST)
+MIC_INDEX_12: Speakers 2 (Realtek HD Audio output with SST)
+MIC_INDEX_13: PC Speaker (Realtek HD Audio output with SST)
+MIC_INDEX_14: Microphone Array (Realtek HD Audio Mic Array input)
+MIC_INDEX_15: Headphones (Realtek HD Audio 2nd output)
+MIC_INDEX_16: Stereo Mix (Realtek HD Audio Stereo input)
+MIC_INDEX_17: Speakers ()
+MIC_INDEX_18: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OPPO Enco Buds2))
+MIC_INDEX_19: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OPPO Enco Buds2))
+MIC_INDEX_20: Speakers (Nahimic mirroring Wave Speaker)
+MIC_INDEX_21: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(JBL WAVE BUDS))
+MIC_INDEX_22: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(JBL WAVE BUDS))
+MIC_INDEX_23: Speakers (Nahimic Easy Surround)
+MIC_INDEX_24: Speakers (Nahimic Wave Speaker)
+MIC_INDEX_25: Output (@System32\drivers\bthhfenum.sys,#4;%1 Hands-Free HF Audio%0
+;(OnePlus 10 Pro 5G))
+MIC_INDEX_26: Input (@System32\drivers\bthhfenum.sys,#4;%1 Hands-Free HF Audio%0
+;(OnePlus 10 Pro 5G))
+MIC_INDEX_27: Headphones ()
+MIC_INDEX_28: Input ()
+MIC_INDEX_29: Headphones ()

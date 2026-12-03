@@ -1,0 +1,12 @@
+{
+    "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "vscode": "C:\\Users\\YourName\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+    "notepad": "notepad.exe",
+    "spotify": "C:\\Users\\YourName\\AppData\\Roaming\\Spotify\\Spotify.exe",
+    "cmd": "cmd.exe",
+    "calculator": "calc.exe",
+    "camera": "microsoft.windows.camera:",
+    "edge": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "clock": "ms-clock:",
+    "settings": "ms-settings:"
+} 
